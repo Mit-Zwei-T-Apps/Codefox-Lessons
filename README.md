@@ -14,4 +14,6 @@ Every push is checked automatically (see the Actions tab).
 
 ## License
 
-MIT
+[CC BY-NC-SA 4.0](LICENSE): share and adapt with credit to **Matteo Mit Zwei T**, not commercially, under the same license.
+Selling or other commercial use is only allowed with written permission from Matteo Mit Zwei T (ask at https://github.com/Mit-Zwei-T-Apps).
+By contributing you agree to publish your lesson under this license.
