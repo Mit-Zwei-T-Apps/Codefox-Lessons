@@ -1,1 +1,17 @@
-# Codefox-Lessons
+# Codefox Lessons
+
+Official lessons of [Codefox](https://github.com/Mit-Zwei-T-Apps/Codefox). The app downloads them from this repository.
+
+    catalog.json        courses and lessons
+    <course>/<id>.md    one file per lesson
+
+A lesson is Markdown with exercise blocks (` ```quiz `, ` ```fill `, ` ```order `, ` ```type `) containing JSON. See the existing files.
+
+After changing a lesson, raise its `version` in `catalog.json`, otherwise the app keeps the old copy.
+A new lesson also needs an entry in `catalog.json`. `export` of a course can be `java`, `minecraft` or `web`.
+
+Every push is checked automatically (see the Actions tab).
+
+## License
+
+MIT

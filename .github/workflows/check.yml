@@ -1,0 +1,17 @@
+name: Check lessons
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: lessons
+      - uses: actions/checkout@v4
+        with:
+          repository: Mit-Zwei-T-Apps/Codefox
+          path: app
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node app/scripts/build-bundle.js lessons --check
