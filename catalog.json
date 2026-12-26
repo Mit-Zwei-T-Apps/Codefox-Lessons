@@ -13,19 +13,43 @@
           "id": "01-hello",
           "title": "Your first output",
           "file": "java/01-hello.md",
-          "version": 1
+          "version": 2,
+          "project": false
         },
         {
           "id": "02-variables",
           "title": "Variables",
           "file": "java/02-variables.md",
-          "version": 1
+          "version": 2,
+          "project": false
         },
         {
           "id": "03-if",
           "title": "Decisions with if",
           "file": "java/03-if.md",
-          "version": 1
+          "version": 2,
+          "project": false
+        },
+        {
+          "id": "04-loops",
+          "title": "Loops",
+          "file": "java/04-loops.md",
+          "version": 2,
+          "project": false
+        },
+        {
+          "id": "05-methods",
+          "title": "Methods",
+          "file": "java/05-methods.md",
+          "version": 2,
+          "project": false
+        },
+        {
+          "id": "06-project",
+          "title": "Project: number game",
+          "file": "java/06-project.md",
+          "version": 2,
+          "project": true
         }
       ]
     },
@@ -40,19 +64,43 @@
           "id": "01-message",
           "title": "Talk to the player",
           "file": "minecraft/01-message.md",
-          "version": 1
+          "version": 2,
+          "project": false
         },
         {
           "id": "02-join",
           "title": "React when someone joins",
           "file": "minecraft/02-join.md",
-          "version": 1
+          "version": 2,
+          "project": false
         },
         {
           "id": "03-command",
           "title": "Your own command",
           "file": "minecraft/03-command.md",
-          "version": 1
+          "version": 2,
+          "project": false
+        },
+        {
+          "id": "04-items",
+          "title": "Give items",
+          "file": "minecraft/04-items.md",
+          "version": 2,
+          "project": false
+        },
+        {
+          "id": "05-break",
+          "title": "React to broken blocks",
+          "file": "minecraft/05-break.md",
+          "version": 2,
+          "project": false
+        },
+        {
+          "id": "06-project",
+          "title": "Project: starter kit",
+          "file": "minecraft/06-project.md",
+          "version": 2,
+          "project": true
         }
       ]
     },
@@ -67,19 +115,117 @@
           "id": "01-html",
           "title": "Your first page",
           "file": "web/01-html.md",
-          "version": 1
+          "version": 2,
+          "project": false
         },
         {
           "id": "02-links",
           "title": "Links and lists",
           "file": "web/02-links.md",
-          "version": 1
+          "version": 2,
+          "project": false
         },
         {
           "id": "03-css",
           "title": "Colors with CSS",
           "file": "web/03-css.md",
-          "version": 1
+          "version": 2,
+          "project": false
+        },
+        {
+          "id": "04-boxes",
+          "title": "Boxes and classes",
+          "file": "web/04-boxes.md",
+          "version": 2,
+          "project": false
+        },
+        {
+          "id": "05-buttons",
+          "title": "Buttons and spacing",
+          "file": "web/05-buttons.md",
+          "version": 2,
+          "project": false
+        },
+        {
+          "id": "06-project",
+          "title": "Project: profile card",
+          "file": "web/06-project.md",
+          "version": 2,
+          "project": true
+        }
+      ]
+    },
+    {
+      "id": "python",
+      "title": "Python",
+      "icon": "🐍",
+      "description": "A friendly first language.",
+      "export": "python",
+      "lessons": [
+        {
+          "id": "01-print",
+          "title": "Say hello",
+          "file": "python/01-print.md",
+          "version": 2,
+          "project": false
+        },
+        {
+          "id": "02-variables",
+          "title": "Variables",
+          "file": "python/02-variables.md",
+          "version": 2,
+          "project": false
+        },
+        {
+          "id": "03-if",
+          "title": "Decisions",
+          "file": "python/03-if.md",
+          "version": 2,
+          "project": false
+        },
+        {
+          "id": "04-project",
+          "title": "Project: counting game",
+          "file": "python/04-project.md",
+          "version": 2,
+          "project": true
+        }
+      ]
+    },
+    {
+      "id": "cpp",
+      "title": "C++",
+      "icon": "⚙️",
+      "description": "Fast programs, step by step.",
+      "export": "cpp",
+      "lessons": [
+        {
+          "id": "01-output",
+          "title": "First output",
+          "file": "cpp/01-output.md",
+          "version": 2,
+          "project": false
+        },
+        {
+          "id": "02-variables",
+          "title": "Variables",
+          "file": "cpp/02-variables.md",
+          "version": 2,
+          "project": false
+        },
+        {
+          "id": "03-loops",
+          "title": "Loops",
+          "file": "cpp/03-loops.md",
+          "version": 2,
+          "project": false
+        },
+        {
+          "id": "04-project",
+          "title": "Project: scoreboard",
+          "file": "cpp/04-project.md",
+          "version": 2,
+          "project": true
         }
       ]
     }

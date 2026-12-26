@@ -12,6 +12,10 @@ if (command.getName().equals("hello")) {
 - Compare texts with `.equals(...)`, not with `==`.
 - `return true` tells the server the command worked.
 
+```cheat
+Compare with `.equals(...)`, then `return true;`
+```
+
 ```quiz
 {
   "question": "How do you compare two texts in Java?",

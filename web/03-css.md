@@ -11,6 +11,10 @@
 
 `h1` selects all headings, `color` is the property, `orange` is the value.
 
+```cheat
+`h1 { color: orange; }`
+```
+
 ```quiz
 {
   "question": "What does CSS control?",

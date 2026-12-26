@@ -10,6 +10,10 @@ System.out.println("Hello!");
 - Every statement ends with a **semicolon** `;`.
 - Java cares about capital letters: `System` is not `system`.
 
+```cheat
+`System.out.println("text");` prints a line.
+```
+
 ```quiz
 {
   "question": "Which line prints Hi?",

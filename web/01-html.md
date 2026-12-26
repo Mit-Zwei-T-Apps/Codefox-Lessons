@@ -10,6 +10,10 @@
 - `<h1>` is a big heading, `<p>` is a paragraph.
 - A closing tag has a slash: `</p>`.
 
+```cheat
+`<h1>` heading, `<p>` paragraph.
+```
+
 ```quiz
 {
   "question": "Which tag makes the biggest heading?",

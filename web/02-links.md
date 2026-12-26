@@ -12,6 +12,10 @@ A link uses the `<a>` tag. The address goes into the `href` attribute.
 
 `<ul>` is a list, each `<li>` is one item.
 
+```cheat
+`<a href="https://...">text</a>`, `<ul><li></li></ul>`
+```
+
 ```quiz
 {
   "question": "Which attribute holds the address of a link?",

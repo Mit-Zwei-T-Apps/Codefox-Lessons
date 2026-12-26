@@ -6,9 +6,11 @@ Official lessons of [Codefox](https://github.com/Mit-Zwei-T-Apps/Codefox). The a
     <course>/<id>.md    one file per lesson
 
 A lesson is Markdown with exercise blocks (` ```quiz `, ` ```fill `, ` ```order `, ` ```type `) containing JSON. See the existing files.
+A ` ```cheat ` block holds the short note that appears on the cheat sheet after the lesson.
+Lessons of a course unlock in the order of `catalog.json`. `"project": true` marks a chapter project.
 
 After changing a lesson, raise its `version` in `catalog.json`, otherwise the app keeps the old copy.
-A new lesson also needs an entry in `catalog.json`. `export` of a course can be `java`, `minecraft` or `web`.
+A new lesson also needs an entry in `catalog.json`. `export` of a course can be `java`, `minecraft`, `web`, `python` or `cpp`.
 
 Every push is checked automatically (see the Actions tab).
 

@@ -12,6 +12,10 @@ System.out.println(name);
 - `int` holds whole numbers.
 - `=` puts the value on the right into the box on the left.
 
+```cheat
+`String name = "A";` text, `int age = 12;` number.
+```
+
 ```quiz
 {
   "question": "Which type holds the number 42?",

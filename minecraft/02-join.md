@@ -13,6 +13,10 @@ public void onJoin(PlayerJoinEvent event) {
 - `@EventHandler` marks a method that listens.
 - `+` glues texts together.
 
+```cheat
+`@EventHandler` + `PlayerJoinEvent`; `event.getPlayer()`
+```
+
 ```quiz
 {
   "question": "What marks a method as an event listener?",

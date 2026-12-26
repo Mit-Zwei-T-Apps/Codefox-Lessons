@@ -10,6 +10,10 @@ player.sendMessage("Welcome!");
 
 `player` is the object, `sendMessage` is the method, and the text in quotes is what appears in chat.
 
+```cheat
+`player.sendMessage("Hi");`
+```
+
 ```quiz
 {
   "question": "What does sendMessage do?",
